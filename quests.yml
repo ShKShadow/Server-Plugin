@@ -1,0 +1,1923 @@
+# Quêtes RP. Ajoute des entrées à chaque mise à jour.
+# niveau : facile / moyen / difficile (récompense : 1 / 2 / 3 rubis)
+quests:
+- id: mineur_01
+  metier: Mineur
+  niveau: facile
+  type: break
+  cible: STONE
+  quantite: 64
+  recompense: 1
+  texte: Casser 64 pierre
+- id: mineur_02
+  metier: Mineur
+  niveau: facile
+  type: break
+  cible: COBBLESTONE
+  quantite: 64
+  recompense: 1
+  texte: Casser 64 pierre taillée
+- id: mineur_03
+  metier: Mineur
+  niveau: facile
+  type: break
+  cible: COAL_ORE
+  quantite: 16
+  recompense: 1
+  texte: Casser 16 minerai de charbon
+- id: mineur_04
+  metier: Mineur
+  niveau: facile
+  type: break
+  cible: IRON_ORE
+  quantite: 16
+  recompense: 1
+  texte: Casser 16 minerai de fer
+- id: mineur_05
+  metier: Mineur
+  niveau: facile
+  type: break
+  cible: COPPER_ORE
+  quantite: 16
+  recompense: 1
+  texte: Casser 16 copper ore
+- id: mineur_06
+  metier: Mineur
+  niveau: facile
+  type: break
+  cible: GOLD_ORE
+  quantite: 8
+  recompense: 1
+  texte: Casser 8 gold ore
+- id: mineur_07
+  metier: Mineur
+  niveau: facile
+  type: break
+  cible: REDSTONE_ORE
+  quantite: 16
+  recompense: 1
+  texte: Casser 16 redstone ore
+- id: mineur_08
+  metier: Mineur
+  niveau: moyen
+  type: break
+  cible: LAPIS_ORE
+  quantite: 16
+  recompense: 2
+  texte: Casser 16 lapis ore
+- id: mineur_09
+  metier: Mineur
+  niveau: moyen
+  type: break
+  cible: DIAMOND_ORE
+  quantite: 8
+  recompense: 2
+  texte: Casser 8 diamond ore
+- id: mineur_10
+  metier: Mineur
+  niveau: moyen
+  type: break
+  cible: EMERALD_ORE
+  quantite: 4
+  recompense: 2
+  texte: Casser 4 emerald ore
+- id: mineur_11
+  metier: Mineur
+  niveau: moyen
+  type: break
+  cible: DEEPSLATE
+  quantite: 128
+  recompense: 2
+  texte: Casser 128 deepslate
+- id: mineur_12
+  metier: Mineur
+  niveau: moyen
+  type: break
+  cible: GRAVEL
+  quantite: 64
+  recompense: 2
+  texte: Casser 64 gravel
+- id: mineur_13
+  metier: Mineur
+  niveau: moyen
+  type: break
+  cible: SAND
+  quantite: 64
+  recompense: 2
+  texte: Casser 64 sand
+- id: mineur_14
+  metier: Mineur
+  niveau: moyen
+  type: break
+  cible: OBSIDIAN
+  quantite: 8
+  recompense: 2
+  texte: Casser 8 obsidian
+- id: mineur_15
+  metier: Mineur
+  niveau: difficile
+  type: break
+  cible: AMETHYST_BLOCK
+  quantite: 32
+  recompense: 3
+  texte: Casser 32 amethyst block
+- id: mineur_16
+  metier: Mineur
+  niveau: difficile
+  type: break
+  cible: TUFF
+  quantite: 128
+  recompense: 3
+  texte: Casser 128 tuff
+- id: mineur_17
+  metier: Mineur
+  niveau: difficile
+  type: break
+  cible: ANDESITE
+  quantite: 128
+  recompense: 3
+  texte: Casser 128 andesite
+- id: mineur_18
+  metier: Mineur
+  niveau: difficile
+  type: break
+  cible: DIORITE
+  quantite: 128
+  recompense: 3
+  texte: Casser 128 diorite
+- id: mineur_19
+  metier: Mineur
+  niveau: difficile
+  type: break
+  cible: GRANITE
+  quantite: 128
+  recompense: 3
+  texte: Casser 128 granite
+- id: mineur_20
+  metier: Mineur
+  niveau: difficile
+  type: break
+  cible: NETHER_QUARTZ_ORE
+  quantite: 32
+  recompense: 3
+  texte: Casser 32 nether quartz ore
+- id: bûcheron_01
+  metier: Bûcheron
+  niveau: facile
+  type: break
+  cible: OAK_LOG
+  quantite: 32
+  recompense: 1
+  texte: Casser 32 oak log
+- id: bûcheron_02
+  metier: Bûcheron
+  niveau: facile
+  type: break
+  cible: BIRCH_LOG
+  quantite: 32
+  recompense: 1
+  texte: Casser 32 birch log
+- id: bûcheron_03
+  metier: Bûcheron
+  niveau: facile
+  type: break
+  cible: SPRUCE_LOG
+  quantite: 32
+  recompense: 1
+  texte: Casser 32 spruce log
+- id: bûcheron_04
+  metier: Bûcheron
+  niveau: facile
+  type: break
+  cible: DARK_OAK_LOG
+  quantite: 16
+  recompense: 1
+  texte: Casser 16 dark oak log
+- id: bûcheron_05
+  metier: Bûcheron
+  niveau: facile
+  type: break
+  cible: JUNGLE_LOG
+  quantite: 16
+  recompense: 1
+  texte: Casser 16 jungle log
+- id: bûcheron_06
+  metier: Bûcheron
+  niveau: facile
+  type: break
+  cible: ACACIA_LOG
+  quantite: 16
+  recompense: 1
+  texte: Casser 16 acacia log
+- id: bûcheron_07
+  metier: Bûcheron
+  niveau: facile
+  type: break
+  cible: CHERRY_LOG
+  quantite: 16
+  recompense: 1
+  texte: Casser 16 cherry log
+- id: bûcheron_08
+  metier: Bûcheron
+  niveau: moyen
+  type: break
+  cible: MANGROVE_LOG
+  quantite: 32
+  recompense: 2
+  texte: Casser 32 mangrove log
+- id: bûcheron_09
+  metier: Bûcheron
+  niveau: moyen
+  type: break
+  cible: CRIMSON_STEM
+  quantite: 16
+  recompense: 2
+  texte: Casser 16 crimson stem
+- id: bûcheron_10
+  metier: Bûcheron
+  niveau: moyen
+  type: break
+  cible: WARPED_STEM
+  quantite: 16
+  recompense: 2
+  texte: Casser 16 warped stem
+- id: bûcheron_11
+  metier: Bûcheron
+  niveau: moyen
+  type: break
+  cible: OAK_LEAVES
+  quantite: 128
+  recompense: 2
+  texte: Casser 128 oak leaves
+- id: bûcheron_12
+  metier: Bûcheron
+  niveau: moyen
+  type: break
+  cible: BAMBOO
+  quantite: 64
+  recompense: 2
+  texte: Casser 64 bamboo
+- id: bûcheron_13
+  metier: Bûcheron
+  niveau: moyen
+  type: break
+  cible: MUSHROOM_STEM
+  quantite: 16
+  recompense: 2
+  texte: Casser 16 mushroom stem
+- id: bûcheron_14
+  metier: Bûcheron
+  niveau: moyen
+  type: break
+  cible: OAK_SAPLING
+  quantite: 16
+  recompense: 2
+  texte: Casser 16 oak sapling
+- id: bûcheron_15
+  metier: Bûcheron
+  niveau: difficile
+  type: break
+  cible: SPRUCE_SAPLING
+  quantite: 32
+  recompense: 3
+  texte: Casser 32 spruce sapling
+- id: bûcheron_16
+  metier: Bûcheron
+  niveau: difficile
+  type: break
+  cible: BIRCH_SAPLING
+  quantite: 32
+  recompense: 3
+  texte: Casser 32 birch sapling
+- id: bûcheron_17
+  metier: Bûcheron
+  niveau: difficile
+  type: break
+  cible: AZALEA
+  quantite: 32
+  recompense: 3
+  texte: Casser 32 azalea
+- id: bûcheron_18
+  metier: Bûcheron
+  niveau: difficile
+  type: break
+  cible: MOSS_BLOCK
+  quantite: 64
+  recompense: 3
+  texte: Casser 64 moss block
+- id: bûcheron_19
+  metier: Bûcheron
+  niveau: difficile
+  type: break
+  cible: PODZOL
+  quantite: 64
+  recompense: 3
+  texte: Casser 64 podzol
+- id: bûcheron_20
+  metier: Bûcheron
+  niveau: difficile
+  type: break
+  cible: COCOA
+  quantite: 32
+  recompense: 3
+  texte: Casser 32 cocoa
+- id: boulanger_01
+  metier: Boulanger
+  niveau: facile
+  type: craft
+  cible: BREAD
+  quantite: 16
+  recompense: 1
+  texte: Fabriquer 16 bread
+- id: boulanger_02
+  metier: Boulanger
+  niveau: facile
+  type: craft
+  cible: COOKIE
+  quantite: 32
+  recompense: 1
+  texte: Fabriquer 32 cookie
+- id: boulanger_03
+  metier: Boulanger
+  niveau: facile
+  type: craft
+  cible: CAKE
+  quantite: 2
+  recompense: 1
+  texte: Fabriquer 2 cake
+- id: boulanger_04
+  metier: Boulanger
+  niveau: facile
+  type: craft
+  cible: PUMPKIN_PIE
+  quantite: 8
+  recompense: 1
+  texte: Fabriquer 8 pumpkin pie
+- id: boulanger_05
+  metier: Boulanger
+  niveau: facile
+  type: craft
+  cible: BAKED_POTATO
+  quantite: 16
+  recompense: 1
+  texte: Fabriquer 16 baked potato
+- id: boulanger_06
+  metier: Boulanger
+  niveau: facile
+  type: craft
+  cible: MUSHROOM_STEW
+  quantite: 4
+  recompense: 1
+  texte: Fabriquer 4 mushroom stew
+- id: boulanger_07
+  metier: Boulanger
+  niveau: facile
+  type: craft
+  cible: BEETROOT_SOUP
+  quantite: 4
+  recompense: 1
+  texte: Fabriquer 4 beetroot soup
+- id: boulanger_08
+  metier: Boulanger
+  niveau: moyen
+  type: craft
+  cible: COOKED_BEEF
+  quantite: 32
+  recompense: 2
+  texte: Fabriquer 32 cooked beef
+- id: boulanger_09
+  metier: Boulanger
+  niveau: moyen
+  type: craft
+  cible: COOKED_PORKCHOP
+  quantite: 32
+  recompense: 2
+  texte: Fabriquer 32 cooked porkchop
+- id: boulanger_10
+  metier: Boulanger
+  niveau: moyen
+  type: craft
+  cible: COOKED_CHICKEN
+  quantite: 32
+  recompense: 2
+  texte: Fabriquer 32 cooked chicken
+- id: boulanger_11
+  metier: Boulanger
+  niveau: moyen
+  type: craft
+  cible: RABBIT_STEW
+  quantite: 4
+  recompense: 2
+  texte: Fabriquer 4 rabbit stew
+- id: boulanger_12
+  metier: Boulanger
+  niveau: moyen
+  type: craft
+  cible: SUSPICIOUS_STEW
+  quantite: 4
+  recompense: 2
+  texte: Fabriquer 4 suspicious stew
+- id: boulanger_13
+  metier: Boulanger
+  niveau: moyen
+  type: craft
+  cible: HAY_BLOCK
+  quantite: 16
+  recompense: 2
+  texte: Fabriquer 16 hay block
+- id: boulanger_14
+  metier: Boulanger
+  niveau: moyen
+  type: craft
+  cible: SWEET_BERRIES
+  quantite: 32
+  recompense: 2
+  texte: Fabriquer 32 sweet berries
+- id: boulanger_15
+  metier: Boulanger
+  niveau: difficile
+  type: craft
+  cible: GOLDEN_CARROT
+  quantite: 16
+  recompense: 3
+  texte: Fabriquer 16 golden carrot
+- id: boulanger_16
+  metier: Boulanger
+  niveau: difficile
+  type: craft
+  cible: MELON_SLICE
+  quantite: 64
+  recompense: 3
+  texte: Fabriquer 64 melon slice
+- id: boulanger_17
+  metier: Boulanger
+  niveau: difficile
+  type: craft
+  cible: APPLE
+  quantite: 64
+  recompense: 3
+  texte: Fabriquer 64 apple
+- id: boulanger_18
+  metier: Boulanger
+  niveau: difficile
+  type: craft
+  cible: COOKED_COD
+  quantite: 64
+  recompense: 3
+  texte: Fabriquer 64 cooked cod
+- id: boulanger_19
+  metier: Boulanger
+  niveau: difficile
+  type: craft
+  cible: COOKED_SALMON
+  quantite: 64
+  recompense: 3
+  texte: Fabriquer 64 cooked salmon
+- id: boulanger_20
+  metier: Boulanger
+  niveau: difficile
+  type: craft
+  cible: COOKED_MUTTON
+  quantite: 64
+  recompense: 3
+  texte: Fabriquer 64 cooked mutton
+- id: forgeron_01
+  metier: Forgeron
+  niveau: facile
+  type: craft
+  cible: IRON_SWORD
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 iron sword
+- id: forgeron_02
+  metier: Forgeron
+  niveau: facile
+  type: craft
+  cible: IRON_PICKAXE
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 iron pickaxe
+- id: forgeron_03
+  metier: Forgeron
+  niveau: facile
+  type: craft
+  cible: IRON_AXE
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 iron axe
+- id: forgeron_04
+  metier: Forgeron
+  niveau: facile
+  type: craft
+  cible: IRON_SHOVEL
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 iron shovel
+- id: forgeron_05
+  metier: Forgeron
+  niveau: facile
+  type: craft
+  cible: IRON_HOE
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 iron hoe
+- id: forgeron_06
+  metier: Forgeron
+  niveau: facile
+  type: craft
+  cible: IRON_HELMET
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 iron helmet
+- id: forgeron_07
+  metier: Forgeron
+  niveau: facile
+  type: craft
+  cible: IRON_CHESTPLATE
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 iron chestplate
+- id: forgeron_08
+  metier: Forgeron
+  niveau: moyen
+  type: craft
+  cible: IRON_LEGGINGS
+  quantite: 2
+  recompense: 2
+  texte: Fabriquer 2 iron leggings
+- id: forgeron_09
+  metier: Forgeron
+  niveau: moyen
+  type: craft
+  cible: IRON_BOOTS
+  quantite: 2
+  recompense: 2
+  texte: Fabriquer 2 iron boots
+- id: forgeron_10
+  metier: Forgeron
+  niveau: moyen
+  type: craft
+  cible: SHIELD
+  quantite: 4
+  recompense: 2
+  texte: Fabriquer 4 shield
+- id: forgeron_11
+  metier: Forgeron
+  niveau: moyen
+  type: craft
+  cible: ANVIL
+  quantite: 2
+  recompense: 2
+  texte: Fabriquer 2 anvil
+- id: forgeron_12
+  metier: Forgeron
+  niveau: moyen
+  type: craft
+  cible: IRON_DOOR
+  quantite: 4
+  recompense: 2
+  texte: Fabriquer 4 iron door
+- id: forgeron_13
+  metier: Forgeron
+  niveau: moyen
+  type: craft
+  cible: IRON_BARS
+  quantite: 32
+  recompense: 2
+  texte: Fabriquer 32 iron bars
+- id: forgeron_14
+  metier: Forgeron
+  niveau: moyen
+  type: craft
+  cible: IRON_TRAPDOOR
+  quantite: 4
+  recompense: 2
+  texte: Fabriquer 4 iron trapdoor
+- id: forgeron_15
+  metier: Forgeron
+  niveau: difficile
+  type: craft
+  cible: BUCKET
+  quantite: 16
+  recompense: 3
+  texte: Fabriquer 16 bucket
+- id: forgeron_16
+  metier: Forgeron
+  niveau: difficile
+  type: craft
+  cible: SHEARS
+  quantite: 8
+  recompense: 3
+  texte: Fabriquer 8 shears
+- id: forgeron_17
+  metier: Forgeron
+  niveau: difficile
+  type: craft
+  cible: CHAIN
+  quantite: 64
+  recompense: 3
+  texte: Fabriquer 64 chain
+- id: forgeron_18
+  metier: Forgeron
+  niveau: difficile
+  type: craft
+  cible: HOPPER
+  quantite: 8
+  recompense: 3
+  texte: Fabriquer 8 hopper
+- id: forgeron_19
+  metier: Forgeron
+  niveau: difficile
+  type: craft
+  cible: GRINDSTONE
+  quantite: 4
+  recompense: 3
+  texte: Fabriquer 4 grindstone
+- id: forgeron_20
+  metier: Forgeron
+  niveau: difficile
+  type: craft
+  cible: SMITHING_TABLE
+  quantite: 4
+  recompense: 3
+  texte: Fabriquer 4 smithing table
+- id: marchand_01
+  metier: Marchand
+  niveau: facile
+  type: craft
+  cible: CHEST
+  quantite: 8
+  recompense: 1
+  texte: Fabriquer 8 chest
+- id: marchand_02
+  metier: Marchand
+  niveau: facile
+  type: craft
+  cible: BARREL
+  quantite: 4
+  recompense: 1
+  texte: Fabriquer 4 barrel
+- id: marchand_03
+  metier: Marchand
+  niveau: facile
+  type: craft
+  cible: COMPASS
+  quantite: 2
+  recompense: 1
+  texte: Fabriquer 2 compass
+- id: marchand_04
+  metier: Marchand
+  niveau: facile
+  type: craft
+  cible: CLOCK
+  quantite: 2
+  recompense: 1
+  texte: Fabriquer 2 clock
+- id: marchand_05
+  metier: Marchand
+  niveau: facile
+  type: craft
+  cible: MAP
+  quantite: 4
+  recompense: 1
+  texte: Fabriquer 4 map
+- id: marchand_06
+  metier: Marchand
+  niveau: facile
+  type: craft
+  cible: ITEM_FRAME
+  quantite: 8
+  recompense: 1
+  texte: Fabriquer 8 item frame
+- id: marchand_07
+  metier: Marchand
+  niveau: facile
+  type: craft
+  cible: LEAD
+  quantite: 4
+  recompense: 1
+  texte: Fabriquer 4 lead
+- id: marchand_08
+  metier: Marchand
+  niveau: moyen
+  type: craft
+  cible: SADDLE
+  quantite: 2
+  recompense: 2
+  texte: Fabriquer 2 saddle
+- id: marchand_09
+  metier: Marchand
+  niveau: moyen
+  type: craft
+  cible: BELL
+  quantite: 2
+  recompense: 2
+  texte: Fabriquer 2 bell
+- id: marchand_10
+  metier: Marchand
+  niveau: moyen
+  type: craft
+  cible: LANTERN
+  quantite: 16
+  recompense: 2
+  texte: Fabriquer 16 lantern
+- id: marchand_11
+  metier: Marchand
+  niveau: moyen
+  type: craft
+  cible: CAMPFIRE
+  quantite: 4
+  recompense: 2
+  texte: Fabriquer 4 campfire
+- id: marchand_12
+  metier: Marchand
+  niveau: moyen
+  type: craft
+  cible: ENDER_CHEST
+  quantite: 2
+  recompense: 2
+  texte: Fabriquer 2 ender chest
+- id: marchand_13
+  metier: Marchand
+  niveau: moyen
+  type: craft
+  cible: TRAPPED_CHEST
+  quantite: 4
+  recompense: 2
+  texte: Fabriquer 4 trapped chest
+- id: marchand_14
+  metier: Marchand
+  niveau: moyen
+  type: craft
+  cible: SHULKER_BOX
+  quantite: 2
+  recompense: 2
+  texte: Fabriquer 2 shulker box
+- id: marchand_15
+  metier: Marchand
+  niveau: difficile
+  type: craft
+  cible: PAPER
+  quantite: 128
+  recompense: 3
+  texte: Fabriquer 128 paper
+- id: marchand_16
+  metier: Marchand
+  niveau: difficile
+  type: craft
+  cible: ARROW
+  quantite: 256
+  recompense: 3
+  texte: Fabriquer 256 arrow
+- id: marchand_17
+  metier: Marchand
+  niveau: difficile
+  type: craft
+  cible: EMERALD_BLOCK
+  quantite: 4
+  recompense: 3
+  texte: Fabriquer 4 emerald block
+- id: marchand_18
+  metier: Marchand
+  niveau: difficile
+  type: craft
+  cible: GOLD_BLOCK
+  quantite: 4
+  recompense: 3
+  texte: Fabriquer 4 gold block
+- id: marchand_19
+  metier: Marchand
+  niveau: difficile
+  type: craft
+  cible: CRAFTING_TABLE
+  quantite: 16
+  recompense: 3
+  texte: Fabriquer 16 crafting table
+- id: marchand_20
+  metier: Marchand
+  niveau: difficile
+  type: craft
+  cible: BOOK
+  quantite: 32
+  recompense: 3
+  texte: Fabriquer 32 book
+- id: aubergiste_01
+  metier: Aubergiste
+  niveau: facile
+  type: craft
+  cible: TORCH
+  quantite: 64
+  recompense: 1
+  texte: Fabriquer 64 torch
+- id: aubergiste_02
+  metier: Aubergiste
+  niveau: facile
+  type: craft
+  cible: LANTERN
+  quantite: 8
+  recompense: 1
+  texte: Fabriquer 8 lantern
+- id: aubergiste_03
+  metier: Aubergiste
+  niveau: facile
+  type: craft
+  cible: CAMPFIRE
+  quantite: 2
+  recompense: 1
+  texte: Fabriquer 2 campfire
+- id: aubergiste_04
+  metier: Aubergiste
+  niveau: facile
+  type: craft
+  cible: FLOWER_POT
+  quantite: 8
+  recompense: 1
+  texte: Fabriquer 8 flower pot
+- id: aubergiste_05
+  metier: Aubergiste
+  niveau: facile
+  type: craft
+  cible: CANDLE
+  quantite: 16
+  recompense: 1
+  texte: Fabriquer 16 candle
+- id: aubergiste_06
+  metier: Aubergiste
+  niveau: facile
+  type: craft
+  cible: BARREL
+  quantite: 4
+  recompense: 1
+  texte: Fabriquer 4 barrel
+- id: aubergiste_07
+  metier: Aubergiste
+  niveau: facile
+  type: craft
+  cible: JUKEBOX
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 jukebox
+- id: aubergiste_08
+  metier: Aubergiste
+  niveau: moyen
+  type: craft
+  cible: NOTE_BLOCK
+  quantite: 2
+  recompense: 2
+  texte: Fabriquer 2 note block
+- id: aubergiste_09
+  metier: Aubergiste
+  niveau: moyen
+  type: craft
+  cible: BOOKSHELF
+  quantite: 8
+  recompense: 2
+  texte: Fabriquer 8 bookshelf
+- id: aubergiste_10
+  metier: Aubergiste
+  niveau: moyen
+  type: craft
+  cible: COOKED_CHICKEN
+  quantite: 16
+  recompense: 2
+  texte: Fabriquer 16 cooked chicken
+- id: aubergiste_11
+  metier: Aubergiste
+  niveau: moyen
+  type: craft
+  cible: BAKED_POTATO
+  quantite: 32
+  recompense: 2
+  texte: Fabriquer 32 baked potato
+- id: aubergiste_12
+  metier: Aubergiste
+  niveau: moyen
+  type: craft
+  cible: RABBIT_STEW
+  quantite: 4
+  recompense: 2
+  texte: Fabriquer 4 rabbit stew
+- id: aubergiste_13
+  metier: Aubergiste
+  niveau: moyen
+  type: craft
+  cible: MUSHROOM_STEW
+  quantite: 8
+  recompense: 2
+  texte: Fabriquer 8 mushroom stew
+- id: aubergiste_14
+  metier: Aubergiste
+  niveau: moyen
+  type: craft
+  cible: PUMPKIN_PIE
+  quantite: 16
+  recompense: 2
+  texte: Fabriquer 16 pumpkin pie
+- id: aubergiste_15
+  metier: Aubergiste
+  niveau: difficile
+  type: craft
+  cible: COOKIE
+  quantite: 128
+  recompense: 3
+  texte: Fabriquer 128 cookie
+- id: aubergiste_16
+  metier: Aubergiste
+  niveau: difficile
+  type: craft
+  cible: BREAD
+  quantite: 64
+  recompense: 3
+  texte: Fabriquer 64 bread
+- id: aubergiste_17
+  metier: Aubergiste
+  niveau: difficile
+  type: craft
+  cible: CAKE
+  quantite: 8
+  recompense: 3
+  texte: Fabriquer 8 cake
+- id: aubergiste_18
+  metier: Aubergiste
+  niveau: difficile
+  type: craft
+  cible: CHEST
+  quantite: 16
+  recompense: 3
+  texte: Fabriquer 16 chest
+- id: aubergiste_19
+  metier: Aubergiste
+  niveau: difficile
+  type: craft
+  cible: TABLE
+  quantite: 4
+  recompense: 3
+  texte: Fabriquer 4 table
+- id: aubergiste_20
+  metier: Aubergiste
+  niveau: difficile
+  type: craft
+  cible: DECORATED_POT
+  quantite: 4
+  recompense: 3
+  texte: Fabriquer 4 decorated pot
+- id: garde_01
+  metier: Garde
+  niveau: facile
+  type: kill
+  cible: ZOMBIE
+  quantite: 20
+  recompense: 1
+  texte: Tuer 20 zombie
+- id: garde_02
+  metier: Garde
+  niveau: facile
+  type: kill
+  cible: SKELETON
+  quantite: 15
+  recompense: 1
+  texte: Tuer 15 skeleton
+- id: garde_03
+  metier: Garde
+  niveau: facile
+  type: kill
+  cible: SPIDER
+  quantite: 15
+  recompense: 1
+  texte: Tuer 15 spider
+- id: garde_04
+  metier: Garde
+  niveau: facile
+  type: kill
+  cible: CREEPER
+  quantite: 10
+  recompense: 1
+  texte: Tuer 10 creeper
+- id: garde_05
+  metier: Garde
+  niveau: facile
+  type: kill
+  cible: ENDERMAN
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 enderman
+- id: garde_06
+  metier: Garde
+  niveau: facile
+  type: kill
+  cible: WITCH
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 witch
+- id: garde_07
+  metier: Garde
+  niveau: facile
+  type: kill
+  cible: PILLAGER
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 pillager
+- id: garde_08
+  metier: Garde
+  niveau: moyen
+  type: kill
+  cible: VINDICATOR
+  quantite: 10
+  recompense: 2
+  texte: Tuer 10 vindicator
+- id: garde_09
+  metier: Garde
+  niveau: moyen
+  type: kill
+  cible: PHANTOM
+  quantite: 10
+  recompense: 2
+  texte: Tuer 10 phantom
+- id: garde_10
+  metier: Garde
+  niveau: moyen
+  type: kill
+  cible: DROWNED
+  quantite: 20
+  recompense: 2
+  texte: Tuer 20 drowned
+- id: garde_11
+  metier: Garde
+  niveau: moyen
+  type: kill
+  cible: HUSK
+  quantite: 20
+  recompense: 2
+  texte: Tuer 20 husk
+- id: garde_12
+  metier: Garde
+  niveau: moyen
+  type: kill
+  cible: STRAY
+  quantite: 20
+  recompense: 2
+  texte: Tuer 20 stray
+- id: garde_13
+  metier: Garde
+  niveau: moyen
+  type: kill
+  cible: BLAZE
+  quantite: 10
+  recompense: 2
+  texte: Tuer 10 blaze
+- id: garde_14
+  metier: Garde
+  niveau: moyen
+  type: kill
+  cible: GHAST
+  quantite: 6
+  recompense: 2
+  texte: Tuer 6 ghast
+- id: garde_15
+  metier: Garde
+  niveau: difficile
+  type: kill
+  cible: MAGMA_CUBE
+  quantite: 40
+  recompense: 3
+  texte: Tuer 40 magma cube
+- id: garde_16
+  metier: Garde
+  niveau: difficile
+  type: kill
+  cible: SLIME
+  quantite: 40
+  recompense: 3
+  texte: Tuer 40 slime
+- id: garde_17
+  metier: Garde
+  niveau: difficile
+  type: kill
+  cible: CAVE_SPIDER
+  quantite: 40
+  recompense: 3
+  texte: Tuer 40 cave spider
+- id: garde_18
+  metier: Garde
+  niveau: difficile
+  type: kill
+  cible: RAVAGER
+  quantite: 4
+  recompense: 3
+  texte: Tuer 4 ravager
+- id: garde_19
+  metier: Garde
+  niveau: difficile
+  type: kill
+  cible: ZOMBIE_VILLAGER
+  quantite: 20
+  recompense: 3
+  texte: Tuer 20 zombie villager
+- id: garde_20
+  metier: Garde
+  niveau: difficile
+  type: kill
+  cible: EVOKER
+  quantite: 8
+  recompense: 3
+  texte: Tuer 8 evoker
+- id: policier_01
+  metier: Policier
+  niveau: facile
+  type: kill
+  cible: ZOMBIE
+  quantite: 10
+  recompense: 1
+  texte: Tuer 10 zombie
+- id: policier_02
+  metier: Policier
+  niveau: facile
+  type: kill
+  cible: SKELETON
+  quantite: 10
+  recompense: 1
+  texte: Tuer 10 skeleton
+- id: policier_03
+  metier: Policier
+  niveau: facile
+  type: kill
+  cible: SPIDER
+  quantite: 10
+  recompense: 1
+  texte: Tuer 10 spider
+- id: policier_04
+  metier: Policier
+  niveau: facile
+  type: kill
+  cible: CREEPER
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 creeper
+- id: policier_05
+  metier: Policier
+  niveau: facile
+  type: kill
+  cible: VINDICATOR
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 vindicator
+- id: policier_06
+  metier: Policier
+  niveau: facile
+  type: kill
+  cible: PILLAGER
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 pillager
+- id: policier_07
+  metier: Policier
+  niveau: facile
+  type: kill
+  cible: WITCH
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 witch
+- id: policier_08
+  metier: Policier
+  niveau: moyen
+  type: kill
+  cible: ENDERMAN
+  quantite: 6
+  recompense: 2
+  texte: Tuer 6 enderman
+- id: policier_09
+  metier: Policier
+  niveau: moyen
+  type: kill
+  cible: HUSK
+  quantite: 10
+  recompense: 2
+  texte: Tuer 10 husk
+- id: policier_10
+  metier: Policier
+  niveau: moyen
+  type: kill
+  cible: DROWNED
+  quantite: 10
+  recompense: 2
+  texte: Tuer 10 drowned
+- id: policier_11
+  metier: Policier
+  niveau: moyen
+  type: kill
+  cible: STRAY
+  quantite: 10
+  recompense: 2
+  texte: Tuer 10 stray
+- id: policier_12
+  metier: Policier
+  niveau: moyen
+  type: kill
+  cible: PHANTOM
+  quantite: 6
+  recompense: 2
+  texte: Tuer 6 phantom
+- id: policier_13
+  metier: Policier
+  niveau: moyen
+  type: kill
+  cible: BLAZE
+  quantite: 6
+  recompense: 2
+  texte: Tuer 6 blaze
+- id: policier_14
+  metier: Policier
+  niveau: moyen
+  type: kill
+  cible: CAVE_SPIDER
+  quantite: 10
+  recompense: 2
+  texte: Tuer 10 cave spider
+- id: policier_15
+  metier: Policier
+  niveau: difficile
+  type: kill
+  cible: ZOMBIE_VILLAGER
+  quantite: 12
+  recompense: 3
+  texte: Tuer 12 zombie villager
+- id: policier_16
+  metier: Policier
+  niveau: difficile
+  type: kill
+  cible: SILVERFISH
+  quantite: 40
+  recompense: 3
+  texte: Tuer 40 silverfish
+- id: policier_17
+  metier: Policier
+  niveau: difficile
+  type: kill
+  cible: ENDERMITE
+  quantite: 40
+  recompense: 3
+  texte: Tuer 40 endermite
+- id: policier_18
+  metier: Policier
+  niveau: difficile
+  type: kill
+  cible: EVOKER
+  quantite: 4
+  recompense: 3
+  texte: Tuer 4 evoker
+- id: policier_19
+  metier: Policier
+  niveau: difficile
+  type: kill
+  cible: RAVAGER
+  quantite: 4
+  recompense: 3
+  texte: Tuer 4 ravager
+- id: policier_20
+  metier: Policier
+  niveau: difficile
+  type: kill
+  cible: GUARDIAN
+  quantite: 12
+  recompense: 3
+  texte: Tuer 12 guardian
+- id: traqueur_01
+  metier: Traqueur
+  niveau: facile
+  type: kill
+  cible: PLAYER
+  quantite: 1
+  recompense: 1
+  texte: Tuer 1 joueur(s) (prime)
+- id: traqueur_02
+  metier: Traqueur
+  niveau: facile
+  type: kill
+  cible: PHANTOM
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 phantom
+- id: traqueur_03
+  metier: Traqueur
+  niveau: facile
+  type: kill
+  cible: ENDERMAN
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 enderman
+- id: traqueur_04
+  metier: Traqueur
+  niveau: facile
+  type: kill
+  cible: WITHER_SKELETON
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 wither skeleton
+- id: traqueur_05
+  metier: Traqueur
+  niveau: facile
+  type: kill
+  cible: BLAZE
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 blaze
+- id: traqueur_06
+  metier: Traqueur
+  niveau: facile
+  type: kill
+  cible: GHAST
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 ghast
+- id: traqueur_07
+  metier: Traqueur
+  niveau: facile
+  type: kill
+  cible: WITCH
+  quantite: 5
+  recompense: 1
+  texte: Tuer 5 witch
+- id: traqueur_08
+  metier: Traqueur
+  niveau: moyen
+  type: kill
+  cible: PILLAGER
+  quantite: 10
+  recompense: 2
+  texte: Tuer 10 pillager
+- id: traqueur_09
+  metier: Traqueur
+  niveau: moyen
+  type: kill
+  cible: RAVAGER
+  quantite: 4
+  recompense: 2
+  texte: Tuer 4 ravager
+- id: traqueur_10
+  metier: Traqueur
+  niveau: moyen
+  type: kill
+  cible: ELDER_GUARDIAN
+  quantite: 2
+  recompense: 2
+  texte: Tuer 2 elder guardian
+- id: traqueur_11
+  metier: Traqueur
+  niveau: moyen
+  type: kill
+  cible: EVOKER
+  quantite: 4
+  recompense: 2
+  texte: Tuer 4 evoker
+- id: traqueur_12
+  metier: Traqueur
+  niveau: moyen
+  type: kill
+  cible: VEX
+  quantite: 20
+  recompense: 2
+  texte: Tuer 20 vex
+- id: traqueur_13
+  metier: Traqueur
+  niveau: moyen
+  type: kill
+  cible: GUARDIAN
+  quantite: 10
+  recompense: 2
+  texte: Tuer 10 guardian
+- id: traqueur_14
+  metier: Traqueur
+  niveau: moyen
+  type: kill
+  cible: SHULKER
+  quantite: 6
+  recompense: 2
+  texte: Tuer 6 shulker
+- id: traqueur_15
+  metier: Traqueur
+  niveau: difficile
+  type: kill
+  cible: ZOGLIN
+  quantite: 12
+  recompense: 3
+  texte: Tuer 12 zoglin
+- id: traqueur_16
+  metier: Traqueur
+  niveau: difficile
+  type: kill
+  cible: HOGLIN
+  quantite: 20
+  recompense: 3
+  texte: Tuer 20 hoglin
+- id: traqueur_17
+  metier: Traqueur
+  niveau: difficile
+  type: kill
+  cible: PIGLIN
+  quantite: 40
+  recompense: 3
+  texte: Tuer 40 piglin
+- id: traqueur_18
+  metier: Traqueur
+  niveau: difficile
+  type: kill
+  cible: PIGLIN_BRUTE
+  quantite: 8
+  recompense: 3
+  texte: Tuer 8 piglin brute
+- id: traqueur_19
+  metier: Traqueur
+  niveau: difficile
+  type: kill
+  cible: BREEZE
+  quantite: 8
+  recompense: 3
+  texte: Tuer 8 breeze
+- id: traqueur_20
+  metier: Traqueur
+  niveau: difficile
+  type: kill
+  cible: WARDEN
+  quantite: 4
+  recompense: 3
+  texte: Tuer 4 warden
+- id: voleur_01
+  metier: Voleur
+  niveau: facile
+  type: break
+  cible: GLASS
+  quantite: 32
+  recompense: 1
+  texte: Casser 32 glass
+- id: voleur_02
+  metier: Voleur
+  niveau: facile
+  type: break
+  cible: GLASS_PANE
+  quantite: 32
+  recompense: 1
+  texte: Casser 32 glass pane
+- id: voleur_03
+  metier: Voleur
+  niveau: facile
+  type: break
+  cible: TRAPPED_CHEST
+  quantite: 4
+  recompense: 1
+  texte: Casser 4 trapped chest
+- id: voleur_04
+  metier: Voleur
+  niveau: facile
+  type: break
+  cible: LEVER
+  quantite: 8
+  recompense: 1
+  texte: Casser 8 lever
+- id: voleur_05
+  metier: Voleur
+  niveau: facile
+  type: break
+  cible: TRIPWIRE_HOOK
+  quantite: 4
+  recompense: 1
+  texte: Casser 4 tripwire hook
+- id: voleur_06
+  metier: Voleur
+  niveau: facile
+  type: break
+  cible: STONE_PRESSURE_PLATE
+  quantite: 4
+  recompense: 1
+  texte: Casser 4 stone pressure plate
+- id: voleur_07
+  metier: Voleur
+  niveau: facile
+  type: break
+  cible: DISPENSER
+  quantite: 1
+  recompense: 1
+  texte: Casser 1 dispenser
+- id: voleur_08
+  metier: Voleur
+  niveau: moyen
+  type: break
+  cible: PISTON
+  quantite: 8
+  recompense: 2
+  texte: Casser 8 piston
+- id: voleur_09
+  metier: Voleur
+  niveau: moyen
+  type: break
+  cible: LADDER
+  quantite: 32
+  recompense: 2
+  texte: Casser 32 ladder
+- id: voleur_10
+  metier: Voleur
+  niveau: moyen
+  type: break
+  cible: COBWEB
+  quantite: 32
+  recompense: 2
+  texte: Casser 32 cobweb
+- id: voleur_11
+  metier: Voleur
+  niveau: moyen
+  type: break
+  cible: SEA_LANTERN
+  quantite: 8
+  recompense: 2
+  texte: Casser 8 sea lantern
+- id: voleur_12
+  metier: Voleur
+  niveau: moyen
+  type: break
+  cible: CHAIN
+  quantite: 16
+  recompense: 2
+  texte: Casser 16 chain
+- id: voleur_13
+  metier: Voleur
+  niveau: moyen
+  type: break
+  cible: IRON_TRAPDOOR
+  quantite: 4
+  recompense: 2
+  texte: Casser 4 iron trapdoor
+- id: voleur_14
+  metier: Voleur
+  niveau: moyen
+  type: break
+  cible: IRON_DOOR
+  quantite: 4
+  recompense: 2
+  texte: Casser 4 iron door
+- id: voleur_15
+  metier: Voleur
+  niveau: difficile
+  type: break
+  cible: ICE
+  quantite: 64
+  recompense: 3
+  texte: Casser 64 ice
+- id: voleur_16
+  metier: Voleur
+  niveau: difficile
+  type: break
+  cible: TNT
+  quantite: 8
+  recompense: 3
+  texte: Casser 8 tnt
+- id: voleur_17
+  metier: Voleur
+  niveau: difficile
+  type: break
+  cible: BOOKSHELF
+  quantite: 32
+  recompense: 3
+  texte: Casser 32 bookshelf
+- id: voleur_18
+  metier: Voleur
+  niveau: difficile
+  type: break
+  cible: BEACON
+  quantite: 4
+  recompense: 3
+  texte: Casser 4 beacon
+- id: voleur_19
+  metier: Voleur
+  niveau: difficile
+  type: break
+  cible: SPONGE
+  quantite: 16
+  recompense: 3
+  texte: Casser 16 sponge
+- id: voleur_20
+  metier: Voleur
+  niveau: difficile
+  type: break
+  cible: HAY_BLOCK
+  quantite: 32
+  recompense: 3
+  texte: Casser 32 hay block
+- id: medecin_01
+  metier: Médecin
+  niveau: facile
+  type: craft
+  cible: GOLDEN_APPLE
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 golden apple
+- id: medecin_02
+  metier: Médecin
+  niveau: facile
+  type: craft
+  cible: ENCHANTED_GOLDEN_APPLE
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 enchanted golden apple
+- id: medecin_03
+  metier: Médecin
+  niveau: facile
+  type: craft
+  cible: GOLDEN_CARROT
+  quantite: 4
+  recompense: 1
+  texte: Fabriquer 4 golden carrot
+- id: medecin_04
+  metier: Médecin
+  niveau: facile
+  type: craft
+  cible: BREAD
+  quantite: 16
+  recompense: 1
+  texte: Fabriquer 16 bread
+- id: medecin_05
+  metier: Médecin
+  niveau: facile
+  type: craft
+  cible: COOKED_BEEF
+  quantite: 16
+  recompense: 1
+  texte: Fabriquer 16 cooked beef
+- id: medecin_06
+  metier: Médecin
+  niveau: facile
+  type: craft
+  cible: COOKED_CHICKEN
+  quantite: 16
+  recompense: 1
+  texte: Fabriquer 16 cooked chicken
+- id: medecin_07
+  metier: Médecin
+  niveau: facile
+  type: craft
+  cible: COOKED_MUTTON
+  quantite: 16
+  recompense: 1
+  texte: Fabriquer 16 cooked mutton
+- id: medecin_08
+  metier: Médecin
+  niveau: moyen
+  type: craft
+  cible: COOKED_COD
+  quantite: 32
+  recompense: 2
+  texte: Fabriquer 32 cooked cod
+- id: medecin_09
+  metier: Médecin
+  niveau: moyen
+  type: craft
+  cible: COOKED_SALMON
+  quantite: 32
+  recompense: 2
+  texte: Fabriquer 32 cooked salmon
+- id: medecin_10
+  metier: Médecin
+  niveau: moyen
+  type: craft
+  cible: COOKED_PORKCHOP
+  quantite: 32
+  recompense: 2
+  texte: Fabriquer 32 cooked porkchop
+- id: medecin_11
+  metier: Médecin
+  niveau: moyen
+  type: craft
+  cible: SUSPICIOUS_STEW
+  quantite: 4
+  recompense: 2
+  texte: Fabriquer 4 suspicious stew
+- id: medecin_12
+  metier: Médecin
+  niveau: moyen
+  type: craft
+  cible: RABBIT_STEW
+  quantite: 4
+  recompense: 2
+  texte: Fabriquer 4 rabbit stew
+- id: medecin_13
+  metier: Médecin
+  niveau: moyen
+  type: craft
+  cible: BAKED_POTATO
+  quantite: 32
+  recompense: 2
+  texte: Fabriquer 32 baked potato
+- id: medecin_14
+  metier: Médecin
+  niveau: moyen
+  type: craft
+  cible: MUSHROOM_STEW
+  quantite: 8
+  recompense: 2
+  texte: Fabriquer 8 mushroom stew
+- id: medecin_15
+  metier: Médecin
+  niveau: difficile
+  type: craft
+  cible: BEETROOT_SOUP
+  quantite: 16
+  recompense: 3
+  texte: Fabriquer 16 beetroot soup
+- id: medecin_16
+  metier: Médecin
+  niveau: difficile
+  type: craft
+  cible: PUMPKIN_PIE
+  quantite: 32
+  recompense: 3
+  texte: Fabriquer 32 pumpkin pie
+- id: medecin_17
+  metier: Médecin
+  niveau: difficile
+  type: craft
+  cible: MELON_SLICE
+  quantite: 64
+  recompense: 3
+  texte: Fabriquer 64 melon slice
+- id: medecin_18
+  metier: Médecin
+  niveau: difficile
+  type: craft
+  cible: APPLE
+  quantite: 64
+  recompense: 3
+  texte: Fabriquer 64 apple
+- id: medecin_19
+  metier: Médecin
+  niveau: difficile
+  type: craft
+  cible: SWEET_BERRIES
+  quantite: 64
+  recompense: 3
+  texte: Fabriquer 64 sweet berries
+- id: medecin_20
+  metier: Médecin
+  niveau: difficile
+  type: craft
+  cible: COOKIE
+  quantite: 128
+  recompense: 3
+  texte: Fabriquer 128 cookie
+- id: bibliothecaire_01
+  metier: Bibliothécaire
+  niveau: facile
+  type: craft
+  cible: BOOKSHELF
+  quantite: 8
+  recompense: 1
+  texte: Fabriquer 8 bookshelf
+- id: bibliothecaire_02
+  metier: Bibliothécaire
+  niveau: facile
+  type: craft
+  cible: BOOK
+  quantite: 16
+  recompense: 1
+  texte: Fabriquer 16 book
+- id: bibliothecaire_03
+  metier: Bibliothécaire
+  niveau: facile
+  type: craft
+  cible: LECTERN
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 lectern
+- id: bibliothecaire_04
+  metier: Bibliothécaire
+  niveau: facile
+  type: craft
+  cible: ENCHANTING_TABLE
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 enchanting table
+- id: bibliothecaire_05
+  metier: Bibliothécaire
+  niveau: facile
+  type: craft
+  cible: WRITABLE_BOOK
+  quantite: 4
+  recompense: 1
+  texte: Fabriquer 4 writable book
+- id: bibliothecaire_06
+  metier: Bibliothécaire
+  niveau: facile
+  type: craft
+  cible: PAPER
+  quantite: 64
+  recompense: 1
+  texte: Fabriquer 64 paper
+- id: bibliothecaire_07
+  metier: Bibliothécaire
+  niveau: facile
+  type: craft
+  cible: CARTOGRAPHY_TABLE
+  quantite: 1
+  recompense: 1
+  texte: Fabriquer 1 cartography table
+- id: bibliothecaire_08
+  metier: Bibliothécaire
+  niveau: moyen
+  type: craft
+  cible: LANTERN
+  quantite: 16
+  recompense: 2
+  texte: Fabriquer 16 lantern
+- id: bibliothecaire_09
+  metier: Bibliothécaire
+  niveau: moyen
+  type: craft
+  cible: BOOK
+  quantite: 64
+  recompense: 2
+  texte: Fabriquer 64 book
+- id: bibliothecaire_10
+  metier: Bibliothécaire
+  niveau: moyen
+  type: craft
+  cible: BOOKSHELF
+  quantite: 32
+  recompense: 2
+  texte: Fabriquer 32 bookshelf
+- id: bibliothecaire_11
+  metier: Bibliothécaire
+  niveau: moyen
+  type: craft
+  cible: CHISELED_BOOKSHELF
+  quantite: 8
+  recompense: 2
+  texte: Fabriquer 8 chiseled bookshelf
+- id: bibliothecaire_12
+  metier: Bibliothécaire
+  niveau: moyen
+  type: craft
+  cible: CANDLE
+  quantite: 32
+  recompense: 2
+  texte: Fabriquer 32 candle
+- id: bibliothecaire_13
+  metier: Bibliothécaire
+  niveau: moyen
+  type: craft
+  cible: MAP
+  quantite: 8
+  recompense: 2
+  texte: Fabriquer 8 map
+- id: bibliothecaire_14
+  metier: Bibliothécaire
+  niveau: moyen
+  type: craft
+  cible: COMPASS
+  quantite: 4
+  recompense: 2
+  texte: Fabriquer 4 compass
+- id: bibliothecaire_15
+  metier: Bibliothécaire
+  niveau: difficile
+  type: craft
+  cible: CLOCK
+  quantite: 8
+  recompense: 3
+  texte: Fabriquer 8 clock
+- id: bibliothecaire_16
+  metier: Bibliothécaire
+  niveau: difficile
+  type: craft
+  cible: INK_SAC
+  quantite: 32
+  recompense: 3
+  texte: Fabriquer 32 ink sac
+- id: bibliothecaire_17
+  metier: Bibliothécaire
+  niveau: difficile
+  type: craft
+  cible: GLOW_INK_SAC
+  quantite: 16
+  recompense: 3
+  texte: Fabriquer 16 glow ink sac
+- id: bibliothecaire_18
+  metier: Bibliothécaire
+  niveau: difficile
+  type: craft
+  cible: CAMPFIRE
+  quantite: 8
+  recompense: 3
+  texte: Fabriquer 8 campfire
+- id: bibliothecaire_19
+  metier: Bibliothécaire
+  niveau: difficile
+  type: craft
+  cible: ITEM_FRAME
+  quantite: 32
+  recompense: 3
+  texte: Fabriquer 32 item frame
+- id: bibliothecaire_20
+  metier: Bibliothécaire
+  niveau: difficile
+  type: craft
+  cible: ENDER_EYE
+  quantite: 16
+  recompense: 3
+  texte: Fabriquer 16 ender eye

@@ -1,0 +1,459 @@
+name: ServerPlugin
+version: 1.0.0
+main: fr.monserveur.plugin.ServerPlugin
+api-version: '26.3'
+depend:
+- BasePlugin
+description: Modules serveur FL SMP (warps, annonces, évènements, bombe nucléaire,
+  boutiques sur coffre, monde test, ordre du tab)
+commands:
+  pw:
+    description: Warps (téléportation, création et suppression pour les ops)
+    usage: /pw [nom | list | set <nom> | del <nom>]
+  announce:
+    description: Annonce globale en couleur
+    usage: /announce <couleur> <message>
+    permission: serverplugin.announce
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  compte:
+    description: Compte à rebours en rouge, un message par seconde
+    usage: /compte <secondes> <message>
+    permission: serverplugin.announce
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  restart:
+    description: Compte à rebours puis kick de tous les joueurs et arrêt du serveur
+      (console uniquement)
+    usage: /restart <secondes> [message]
+    permission: serverplugin.restart
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  event:
+    description: Affiche un évènement en haut de l'écran
+    usage: /event <nom> <couleur> <durée>
+    permission: serverplugin.event
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  nukereprendre:
+    description: Retire la bombe nucléaire à tous les joueurs et te la redonne
+    usage: /nukereprendre
+    permission: serverplugin.givenuke
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  restore:
+    description: 'Restaure un élément du serveur (pour l''instant : nuke = reprendre
+      la bombe nucléaire)'
+    usage: /restore nuke
+    permission: serverplugin.givenuke
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  refairenuke:
+    description: Efface la limite journalière de la bombe pour un joueur
+    usage: /refairenuke <pseudo>
+    permission: serverplugin.givenuke
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  testworld:
+    description: Va dans le monde plat de test (reset chaque jour à 00h00). /testworld
+      leave pour revenir
+    usage: /testworld [leave]
+    permission: serverplugin.testworld
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  recherche:
+    description: Cherche une boutique sur coffre qui vend un item (nom en anglais)
+    usage: /recherche <item>
+    permission: serverplugin.recherche
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  ville:
+    description: 'Villes liées aux clans : create, spawn, ban, claim, unclaim, message'
+    usage: /ville <create|spawn|ban|unban|claim|unclaim|message|viewclaim|delete|setspawnpoint|list|info|rename>
+      ...
+    permission: serverplugin.ville
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  adminhouse:
+    description: Va dans le monde normal de l'adminhouse. /adminhouse leave pour revenir
+    usage: /adminhouse [leave | setspawn]
+    permission: serverplugin.adminhouse
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  rubis:
+    description: Panneau d'achat des rubis
+    usage: /rubis
+    permission: serverplugin.rubis
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  premiumgive:
+    description: Donne le premium ou premium+ pour 1 mois
+    usage: /premiumgive <pseudo> <premium|premium+>
+    permission: serverplugin.premiumgive
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  journalmaj:
+    description: Journal des mises à jour (/journalmaj add <version> <texte> pour
+      les devs)
+    usage: /journalmaj [add <version> <texte>]
+    permission: serverplugin.journal
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  rp:
+    description: Choisir son travail RP (/rp panel, /rp reset)
+    usage: /rp [panel|reset]
+    permission: serverplugin.rp
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  nom:
+    description: Choisir son nom RP (/nom reset pour le supprimer)
+    usage: /nom <nom | reset> ou /nom <pseudo> <nom | reset> (ops)
+    permission: serverplugin.rp
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  wiki:
+    description: Panel avec toutes les commandes du serveur et leur explication
+    usage: /wiki
+    permission: serverplugin.wiki
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  dreamok:
+    description: Confirme que tu as déjà le mod Dream Displays (le message ne revient
+      plus)
+    usage: /dreamok
+    permission: serverplugin.wiki
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  tvmod:
+    description: Ouvre le panneau d'installation de Dream Displays (TV)
+    usage: /tvmod
+    permission: serverplugin.tvmod
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  tvcheck:
+    description: Affiche les canaux de plugin d'un joueur, pour vérifier la détection
+      du mod TV
+    usage: /tvcheck <pseudo>
+    permission: serverplugin.tvcheck
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  sugg:
+    description: Envoyer une suggestion au staff (/sugg list pour les ops)
+    usage: /sugg <texte>
+    permission: serverplugin.sugg
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  givespecial:
+    description: Donne un item spécial (pioche_exaltee)
+    usage: /givespecial <item> [pseudo]
+    permission: serverplugin.givespecial
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  langue:
+    description: Choisir la langue des messages (fr, en, pl, de)
+    usage: /langue <fr|en|pl|de>
+    permission: serverplugin.langue
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  ec:
+    description: Ouvre ton enderchest portable (premium et premium+)
+    usage: /ec
+    permission: serverplugin.ec
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  craft:
+    description: Ouvre un établi portable (premium et premium+)
+    usage: /craft
+    permission: serverplugin.ec
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  ecreset:
+    description: Vide les enderchests de tout le monde (sauf Frauptis)
+    usage: /ecreset
+    permission: serverplugin.ecreset
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  spawnmarchant:
+    description: Fait apparaître le marchand exalté au spawn (s'il n'existe pas)
+    usage: /spawnmarchant
+    permission: serverplugin.spawnmarchant
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  couriel:
+    description: Envoyer un courriel (texte et objet) à un joueur, même hors ligne,
+      ou ouvrir ta boîte
+    usage: /couriel <envoyer <pseudo> <texte> | boite>
+    permission: serverplugin.couriel
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  explodenow:
+    description: Fait exploser la bombe nucléaire en cours immédiatement
+    usage: /explodenow
+    permission: serverplugin.givenuke
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  marchantdespawn:
+    description: Supprime le marchand exalté
+    usage: /marchantdespawn
+    permission: serverplugin.spawnmarchant
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  marchantcompletepasse:
+    description: Donne tous les articles du marchand exalté à un joueur
+    usage: /marchantcompletepasse <pseudo>
+    permission: serverplugin.spawnmarchant
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  boutique:
+    description: Achète le premium, le premium+ et la passe premium avec des rubis
+    usage: /boutique
+    permission: serverplugin.boutique
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  delpremium:
+    description: Retire le premium à un joueur
+    usage: /delpremium <pseudo>
+    permission: serverplugin.premiumgive
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  completepremium:
+    description: Donne toute l'armure et les outils premium+ à un joueur
+    usage: /completepremium <pseudo>
+    permission: serverplugin.premiumgive
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  gel:
+    description: Gèle ou dégèle un joueur (staff)
+    usage: /gel <pseudo>
+    permission: serverplugin.staff.social
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  mute:
+    description: Coupe ou rétablit le chat d'un joueur (staff)
+    usage: /mute chat <pseudo>
+    permission: serverplugin.staff.social
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  bloque:
+    description: Ne plus voir le chat d'un joueur (toggle)
+    usage: /bloque <pseudo>
+    permission: serverplugin.membre
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  tpahere:
+    description: Demande à un joueur de venir à toi
+    usage: /tpahere <pseudo>
+    permission: serverplugin.membre
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  tpahereaccept:
+    description: Accepte une demande /tpahere
+    usage: /tpahereaccept
+    permission: serverplugin.membre
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  atm:
+    description: Banque personnelle (/atm, /atm depot|retrait <montant>)
+    usage: /atm [depot|retrait <montant>]
+    permission: serverplugin.membre
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  eventprogram:
+    description: Programme un évènement avec annonce (staff)
+    usage: /eventprogram "annonce" "nom" "lieu" "date"
+    permission: serverplugin.staff.social
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  rule:
+    description: Affiche les règles du serveur
+    usage: /rule
+    permission: serverplugin.rule
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  help:
+    description: Panel d'aide par sujet (suit la langue choisie avec /langue)
+    usage: /help
+    permission: serverplugin.help
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  pvpzone:
+    description: Crée des enceintes sans PvP (staff)
+    usage: /pvpzone add <nom> <x1> <z1> <x2> <z2> | remove <nom> | list
+    permission: serverplugin.pvpzone
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  villeadminadd:
+    description: Transforme une ville en ville admin (claims illimités, pas de mobs
+      hostiles, pas de PvP)
+    usage: /villeadminadd <nom de la ville>
+    permission: serverplugin.villeadmin
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  pub:
+    description: Diffuse une pub toutes les 40 min (premium+). Couleurs ou rainbow
+    usage: /pub <couleur|rainbow> <message>
+    permission: serverplugin.pub
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  pubdelete:
+    description: Supprime ta pub
+    usage: /pubdelete
+    permission: serverplugin.pub
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  modpub:
+    description: Modifie ta pub (le timer reste le même)
+    usage: /modpub <couleur|rainbow> <message>
+    permission: serverplugin.pub
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  achetercleexaltee:
+    description: Panel d'achat de la clé des Exaltés (70 rubis)
+    usage: /achetercleexaltee
+    permission: serverplugin.achetercle
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  adminpanel:
+    description: Liste toutes les commandes admin
+    usage: /adminpanel
+    permission: serverplugin.adminpanel
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  bugreport:
+    description: Signale un bug aux devs
+    usage: /bugreport <description>
+    permission: serverplugin.bugreport
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  bugs:
+    description: Panel des bugs signalés (devs)
+    usage: /bugs
+    permission: serverplugin.bugs
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  marchantmenu:
+    description: Ouvre le menu du marchant exalté (à lier à un PNJ)
+    usage: /marchantmenu
+    permission: serverplugin.marchantmenu
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  lootboxexaltee:
+    description: Donne la lootbox exaltée (op)
+    usage: /lootboxexaltee [pseudo]
+    permission: serverplugin.lootboxexaltee
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  premiumtime:
+    description: Temps restant du premium d'un joueur (op)
+    usage: /premiumtime <pseudo>
+    permission: serverplugin.premiumgive
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  glow:
+    description: 'Contour coloré (premium : jaune ; premium+ : toutes couleurs et
+      rainbow)'
+    usage: /glow <couleur|rainbow|off>
+    permission: serverplugin.glow
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  compteur:
+    description: Nombre de joueurs et prochain objectif
+    usage: /compteur
+    permission: serverplugin.compteur
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  metiers:
+    description: Quêtes de ton métier (facile, moyen, difficile)
+    usage: /metiers
+    permission: serverplugin.metiers
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  tetes:
+    description: Donne les 10 têtes royales (op, command block ok)
+    usage: /tetes <joueur|@a|@p|@r>
+    permission: serverplugin.tetes
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  menu:
+    description: Panels de toutes les commandes, par thème
+    usage: /menu
+    permission: serverplugin.menu
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  revelerecettesceptre:
+    description: Révèle la recette du sceptre royal (op)
+    usage: /revelerecettesceptre
+    permission: serverplugin.revelerecette
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  casino:
+    description: 'Parie de l''argent : double ou rien (chance selon la mise)'
+    usage: /casino <montant>
+    permission: serverplugin.casino
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  renommerpass:
+    description: Renomme les pièces du passe déjà obtenues (op)
+    usage: /renommerpass
+    permission: serverplugin.renommerpass
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  back:
+    description: Retour à ta position précédente
+    usage: /back
+    permission: serverplugin.back
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+  containerlogs:
+    description: Historique d un bloc visé (op)
+    usage: /containerlogs [page]
+    permission: serverplugin.containerlogs
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+permissions:
+  serverplugin.warp.set:
+    description: Créer ou supprimer un warp
+    default: op
+  serverplugin.announce:
+    default: op
+  serverplugin.restart:
+    default: op
+  serverplugin.event:
+    default: true
+  serverplugin.givenuke:
+    default: op
+  serverplugin.testworld:
+    description: Accéder au monde de test
+    default: true
+  serverplugin.recherche:
+    description: Rechercher des boutiques sur coffre
+    default: true
+  serverplugin.ville:
+    description: Utiliser les villes
+    default: true
+  serverplugin.givepatate:
+    default: op
+  serverplugin.adminhouse:
+    default: op
+  serverplugin.rubis:
+    description: Ouvrir le panneau des rubis
+    default: true
+  serverplugin.premiumgive:
+    default: op
+  serverplugin.journal:
+    default: true
+  serverplugin.journal.add:
+    description: Ajouter une entrée au journal des mises à jour
+    default: op
+  serverplugin.rp:
+    default: true
+  serverplugin.wiki:
+    default: true
+  serverplugin.tvmod:
+    default: true
+  serverplugin.tvcheck:
+    default: op
+  serverplugin.sugg:
+    default: true
+  serverplugin.sugg.list:
+    default: op
+  serverplugin.givespecial:
+    default: op
+  serverplugin.langue:
+    default: true
+  serverplugin.rp.admin:
+    description: Changer le nom RP des autres joueurs
+    default: op
+  serverplugin.ec:
+    default: true
+  serverplugin.ecreset:
+    default: op
+  serverplugin.spawnmarchant:
+    default: op
+  serverplugin.couriel:
+    default: true
+  serverplugin.boutique:
+    default: true
+  serverplugin.membre:
+    description: Commandes membres (bloque, tpahere, atm)
+    default: true
+  serverplugin.staff.social:
+    description: Commandes staff (gel, mute, eventprogram)
+    default: op
+  serverplugin.rule:
+    default: true
+  serverplugin.help:
+    default: true
+  serverplugin.pvpzone:
+    default: op
+  serverplugin.villeadmin:
+    default: op
+  serverplugin.pub:
+    default: true
+  serverplugin.achetercle:
+    default: true
+  serverplugin.adminpanel:
+    default: op
+  serverplugin.bugreport:
+    default: true
+  serverplugin.bugs:
+    default: true
+  serverplugin.marchantmenu:
+    default: true
+  serverplugin.lootboxexaltee:
+    default: op
+  serverplugin.glow:
+    default: true
+  serverplugin.compteur:
+    default: true
+  serverplugin.metiers:
+    default: true
+  serverplugin.tetes:
+    default: op
+  serverplugin.menu:
+    default: true
+  serverplugin.revelerecette:
+    default: op
+  serverplugin.casino:
+    default: true
+  serverplugin.renommerpass:
+    default: op
+  serverplugin.back:
+    default: true
+  serverplugin.containerlogs:
+    default: op

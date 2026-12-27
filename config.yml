@@ -1,0 +1,39 @@
+# Ordre d'affichage des grades dans le tab (du plus haut au plus bas).
+# Le nom doit correspondre exactement au nom du grade dans grades.yml de BasePlugin.
+tab-order:
+  - Fondateur
+  - Dev
+  - Admin
+  - Gérant Modérateur
+  - Modérateur
+  - Helper
+  - Testeur
+  - Joueur
+
+nuke:
+  # Nombre de TNT posées à chaque activation.
+  # ATTENTION : des dizaines de milliers de TNT qui explosent en même temps peuvent faire freezer ou crasher le serveur.
+  tnt-count: 1000
+  # Nombre de TNT posées par tick (plus petit = moins de lag à la pose)
+  batch-size: 2000
+  # Rayon de dispersion des TNT autour du bloc visé
+  radius: 10
+  # Délai avant explosion, en secondes
+  fuse-seconds: 60
+  # Hauteur de la balise rouge (en blocs)
+  beam-height: 200
+
+rubis:
+  # Prix en argent in-game d'un rubis (/rubis acheter <nombre>)
+  price-money: 5000
+
+
+# Règles affichées par /rule (à modifier librement)
+rules:
+  - Respecte les autres joueurs : pas d'insultes, pas de harcèlement.
+  - Le RP reste RP : pas de méta-game en pleine scène.
+  - Pas de triche, pas de hack, pas d'exploitation de bug (signale-les via /sugg).
+  - Le PvP est interdit dans les enceintes créées par le staff.
+  - Les claims de ville se respectent : ne construis ni ne casse chez les autres.
+  - Ton personnage a un nom et un métier : garde-les cohérents avec ton RP.
+  - Les décisions du staff sont finales ; une contestation passe par /sugg.
